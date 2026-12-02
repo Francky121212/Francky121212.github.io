@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ouedraogo Franck - Développeur Mobile & Web | CV</title>
+    <meta name="description" content="CV professionnel de Ouedraogo Rakiswende Franck Rachid - Développeur Mobile & Web, Génie Informatique, Maintenance & Réseaux">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-gradient"></div>
+        <div class="particles" id="particles"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="brand-bracket">&lt;</span>
+            <span class="brand-name">Franck</span>
+            <span class="brand-slash">/</span>
+            <span class="brand-bracket">&gt;</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link active" data-section="hero">Accueil</a>
+            <a href="#about" class="nav-link" data-section="about">Profil</a>
+            <a href="#experience" class="nav-link" data-section="experience">Expérience</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projets</a>
+            <a href="#skills" class="nav-link" data-section="skills">Compétences</a>
+            <a href="#education" class="nav-link" data-section="education">Formation</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#hero" class="mobile-link" data-section="hero">Accueil</a>
+        <a href="#about" class="mobile-link" data-section="about">Profil</a>
+        <a href="#experience" class="mobile-link" data-section="experience">Expérience</a>
+        <a href="#projects" class="mobile-link" data-section="projects">Projets</a>
+        <a href="#skills" class="mobile-link" data-section="skills">Compétences</a>
+        <a href="#education" class="mobile-link" data-section="education">Formation</a>
+        <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-greeting animate-in">
+                        <span class="greeting-line"></span>
+                        <span class="greeting-text">Bonjour, je suis</span>
+                    </div>
+                    <h1 class="hero-name animate-in delay-1">
+                        <span class="name-first">Ouedraogo</span>
+                        <span class="name-last">Franck<span class="cursor-blink">_</span></span>
+                    </h1>
+                    <div class="hero-title animate-in delay-2">
+                        <span class="title-role" id="typedRole"></span>
+                        <span class="typed-cursor">|</span>
+                    </div>
+                    <p class="hero-description animate-in delay-3">
+                        Diplômé en Génie Informatique, spécialisé en développement mobile et web. 
+                        Je conçois des applications complètes, fluides et maintenables, appuyées par des bases solides en maintenance, réseaux et Web3.
+                    </p>
+                    <div class="hero-cta animate-in delay-4">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i>
+                            Voir mes projets
+                        </a>
+                        <a href="CV_Franck_Ouedraogo.pdf" class="btn btn-secondary" target="_blank" download>
+                            <i class="fas fa-file-pdf"></i>
+                            CV (FR)
+                        </a>
+                        <a href="CV_Franck_Ouedraogo_EN.pdf" class="btn btn-secondary" target="_blank" download>
+                            <i class="fas fa-file-pdf"></i>
+                            CV (EN)
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-envelope"></i>
+                            Me contacter
+                        </a>
+                    </div>
+                    <div class="hero-stats animate-in delay-5">
+                        <div class="stat">
+                            <span class="stat-number" data-count="5">0</span>
+                            <span class="stat-label">Projets</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="4">0</span>
+                            <span class="stat-label">Domaines</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="1">0</span>
+                            <span class="stat-label">Certification</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image animate-in delay-2">
+                    <div class="image-wrapper">
+                        <div class="image-glow"></div>
+                        <div class="image-border">
+                            <img src="photo-franck-pro.jpg" alt="Photo de Ouedraogo Franck" id="profilePhoto">
+                        </div>
+                        <div class="image-badge">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="orbit-ring">
+                            <div class="orbit-dot" style="--delay: 0s;"><i class="fas fa-mobile-alt"></i></div>
+                            <div class="orbit-dot" style="--delay: 1.5s;"><i class="fas fa-globe"></i></div>
+                            <div class="orbit-dot" style="--delay: 3s;"><i class="fab fa-java"></i></div>
+                            <div class="orbit-dot" style="--delay: 4.5s;"><i class="fas fa-network-wired"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator animate-in delay-5">
+                <div class="mouse">
+                    <div class="mouse-wheel"></div>
+                </div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fas fa-user"></i> À propos</span>
+                    <h2 class="section-title">Profil Professionnel</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-card glass-card">
+                        <div class="about-text">
+                            <p>
+                                Diplômé d'une Licence en <strong>Génie Informatique</strong> du <strong>Burkina Institute of Technology (BIT)</strong>, 
+                                spécialisé en <strong>développement mobile</strong> et <strong>développement web</strong>. 
+                                Je maîtrise la conception d'applications pratiques ainsi que la <strong>maintenance informatique</strong>, avec des notions en <strong>réseaux</strong>.
+                            </p>
+                            <p>
+                                Lors de mon stage de deuxième année en août 2025 chez <strong>HackerBoost</strong> (Tamale, Ghana), j'ai découvert l'écosystème <strong>Web3</strong>. 
+                                Je réalise actuellement un stage à <strong>Vennega Labs</strong> afin de mettre mes compétences au service de projets techniques concrets.
+                            </p>
+                        </div>
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fas fa-mobile-alt"></i></div>
+                                <div class="highlight-info">
+                                    <h4>Développement Mobile</h4>
+                                    <p>Spécialité principale : Flutter, Dart & UI/UX mobile</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fas fa-globe"></i></div>
+                                <div class="highlight-info">
+                                    <h4>Développement Web</h4>
+                                    <p>Plateformes éducatives, portails & gestion commerciale</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fas fa-tools"></i></div>
+                                <div class="highlight-info">
+                                    <h4>Maintenance & Réseaux</h4>
+                                    <p>Maintenance matérielle/logicielle & bases TCP/IP</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon"><i class="fas fa-cubes"></i></div>
+                                <div class="highlight-info">
+                                    <h4>Web3 & 3D</h4>
+                                    <p>Initiation Web3 (Ghana) & applications 3D</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fas fa-briefcase"></i> Parcours</span>
+                    <h2 class="section-title">Expérience Professionnelle</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3>Stagiaire Développeur Mobile &amp; Web</h3>
+                                    <span class="timeline-company">
+                                        <i class="fas fa-building"></i> Vennega Labs
+                                    </span>
+                                </div>
+                                <span class="timeline-date">
+                                    <i class="fas fa-calendar"></i> Actuellement (En cours)
+                                </span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>
+                                    <i class="fas fa-chevron-right"></i>
+                                    Développement d'applications <strong>mobiles et web</strong> en collaboration avec l'équipe technique.
+                                </li>
+                                <li>
+                                    <i class="fas fa-chevron-right"></i>
+                                    Participation à la conception et l'évolution de solutions logicielles (dont l'application de gestion commerciale).
+                                </li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">Développement Mobile</span>
+                                <span class="tag">Développement Web</span>
+                                <span class="tag">Travail d'équipe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-header">
+                                <div class="timeline-title-group">
+                                    <h3>Stagiaire – Initiation Web3 (2ᵉ année)</h3>
+                                    <span class="timeline-company">
+                                        <i class="fas fa-map-marker-alt"></i> HackerBoost – Tamale, Ghana
+                                    </span>
+                                </div>
+                                <span class="timeline-date">
+                                    <i class="fas fa-calendar"></i> Août 2025
+                                </span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>
+                                    <i class="fas fa-chevron-right"></i>
+                                    Découverte et initiation aux concepts fondamentaux du <strong>Web3</strong> et des applications décentralisées.
+                                </li>
+                                <li>
+                                    <i class="fas fa-chevron-right"></i>
+                                    Participation aux activités techniques et collaboration au sein d'un environnement international anglophone.
+                                </li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">Web3</span>
+                                <span class="tag">Développement Web</span>
+                                <span class="tag">Anglais</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fas fa-folder-open"></i> Portfolio</span>
+                    <h2 class="section-title">Projets Réalisés</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="project-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-number">01</div>
+                        <h3>Réservation de Tickets de Bus</h3>
+                        <p>Application mobile de réservation en ligne de billets de bus conçue avec une architecture claire et une interface utilisateur fluide.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Mobile</span>
+                        </div>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Sélection de trajets</span>
+                            <span><i class="fas fa-check"></i> Réservation en ligne</span>
+                            <span><i class="fas fa-check"></i> Affichage de tickets</span>
+                        </div>
+                        <a href="https://github.com/Francky121212" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Profil GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="project-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="project-number">02</div>
+                        <h3>E_platform</h3>
+                        <p>Plateforme éducative permettant de déposer des cours, partager un code de classe unique et donner accès aux cours et quiz interactifs.</p>
+                        <div class="project-tech">
+                            <span>Web / App</span>
+                            <span>Cours & Quiz</span>
+                            <span>Code de classe</span>
+                        </div>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Dépôt de cours</span>
+                            <span><i class="fas fa-check"></i> Partage par code classe</span>
+                            <span><i class="fas fa-check"></i> Accès aux quiz</span>
+                        </div>
+                        <a href="https://github.com/Francky121212/E_platform" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Voir le dépôt <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card">
+                        <div class="project-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="project-number">03</div>
+                        <h3>Digital-Platform</h3>
+                        <p>Portail numérique inspiré de Campus Faso, conçu pour centraliser les services et le suivi des établissements d'enseignement privés.</p>
+                        <div class="project-tech">
+                            <span>Web</span>
+                            <span>Portail Académique</span>
+                            <span>Gestion</span>
+                        </div>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Établissements privés</span>
+                            <span><i class="fas fa-check"></i> Parcours étudiant</span>
+                            <span><i class="fas fa-check"></i> Centralisation</span>
+                        </div>
+                        <a href="https://github.com/Francky121212/Digital-Platform" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Voir le dépôt <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card">
+                        <div class="project-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <div class="project-number">04</div>
+                        <h3>3d_App – Anatomie Humaine</h3>
+                        <p>Application interactive en 3D dédiée à la visualisation et à l'exploration détaillée de l'anatomie humaine.</p>
+                        <div class="project-tech">
+                            <span>3D</span>
+                            <span>Application</span>
+                            <span>Anatomie</span>
+                        </div>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Modèles 3D interactifs</span>
+                            <span><i class="fas fa-check"></i> Anatomie humaine</span>
+                            <span><i class="fas fa-check"></i> Interface immersive</span>
+                        </div>
+                        <a href="https://github.com/Francky121212/3d_App" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Voir le dépôt <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card glass-card">
+                        <div class="project-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <div class="project-number">05</div>
+                        <h3>VennegaGestionCommerciale</h3>
+                        <p>Application de gestion commerciale développée en équipe pour le suivi des activités, des ventes et des opérations courantes.</p>
+                        <div class="project-tech">
+                            <span>Gestion Commerciale</span>
+                            <span>Base de données</span>
+                            <span>Collaboration</span>
+                        </div>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Suivi commercial</span>
+                            <span><i class="fas fa-check"></i> Gestion des ventes</span>
+                            <span><i class="fas fa-check"></i> Travail collaboratif</span>
+                        </div>
+                        <a href="https://github.com/omoussaoracle-eng/VennegaGestionCommerciale" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Voir le dépôt <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fas fa-cogs"></i> Expertise</span>
+                    <h2 class="section-title">Compétences Techniques</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-category glass-card">
+                        <div class="skill-cat-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Développement Mobile (Spécialité)</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Flutter</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-code"></i>
+                                <span>Dart</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-layer-group"></i>
+                                <span>UI / UX Mobile</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-cube"></i>
+                                <span>Applications 3D</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card">
+                        <div class="skill-cat-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Développement Web & Données</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML / CSS</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-java"></i>
+                                <span>Java</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-database"></i>
+                                <span>SQL / Bases de données</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card">
+                        <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Maintenance, Réseaux & Web3</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <i class="fas fa-laptop-medical"></i>
+                                <span>Maintenance Matérielle & Logicielle</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-network-wired"></i>
+                                <span>Réseaux (Notions TCP/IP)</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-cubes"></i>
+                                <span>Web3 (Initiation)</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-git-alt"></i>
+                                <span>Git / GitHub</span>
+                                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card">
+                        <div class="skill-cat-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Compétences Transversales</h3>
+                        <div class="soft-skills">
+                            <div class="soft-skill-item">
+                                <i class="fas fa-users-cog"></i>
+                                <span>Leadership d'équipe</span>
+                            </div>
+                            <div class="soft-skill-item">
+                                <i class="fas fa-comments"></i>
+                                <span>Communication</span>
+                            </div>
+                            <div class="soft-skill-item">
+                                <i class="fas fa-puzzle-piece"></i>
+                                <span>Résolution de problèmes</span>
+                            </div>
+                            <div class="soft-skill-item">
+                                <i class="fas fa-bolt"></i>
+                                <span>Initiative</span>
+                            </div>
+                            <div class="soft-skill-item">
+                                <i class="fas fa-handshake"></i>
+                                <span>Travail d'équipe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fas fa-graduation-cap"></i> Parcours</span>
+                    <h2 class="section-title">Formation & Certifications</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="education-grid">
+                    <div class="edu-card glass-card">
+                        <div class="edu-icon"><i class="fas fa-university"></i></div>
+                        <div class="edu-badge completed">Obtenu</div>
+                        <h3>Licence en Génie Informatique</h3>
+                        <p class="edu-school"><i class="fas fa-map-marker-alt"></i> Burkina Institute of Technology (BIT) – Koudougou</p>
+                        <p class="edu-date"><i class="fas fa-calendar-alt"></i> Oct. 2023 – Juil. 2026</p>
+                        <ul class="edu-details">
+                            <li>Spécialité : Développement Mobile</li>
+                            <li>Modules clés : Développement mobile & web, bases de données, maintenance informatique, réseaux</li>
+                            <li>Bourse d'études : 75%</li>
+                        </ul>
+                    </div>
+                    <div class="edu-card glass-card">
+                        <div class="edu-icon"><i class="fas fa-school"></i></div>
+                        <div class="edu-badge completed">Obtenu</div>
+                        <h3>Baccalauréat Série D</h3>
+                        <p class="edu-school"><i class="fas fa-map-marker-alt"></i> Lycée Privé École Nouvelle – Ouahigouya</p>
+                        <p class="edu-date"><i class="fas fa-calendar-alt"></i> Juin 2023</p>
+                        <ul class="edu-details">
+                            <li>Mention : 11,33/20</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="certifications-section">
+                    <h3 class="sub-section-title"><i class="fas fa-certificate"></i> Certification</h3>
+                    <div class="cert-grid">
+                        <div class="cert-card glass-card">
+                            <div class="cert-icon"><i class="fab fa-java"></i></div>
+                            <h4>Java Network Programming</h4>
+                            <p>Mastering TCP/IP : CJNP+ JAVA+</p>
+                            <span class="cert-source">Udemy (OCSALY Academy) – Août 2024 – 8,5h</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities & Languages Section -->
+        <section class="section" id="activities">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fas fa-globe"></i> Extra</span>
+                    <h2 class="section-title">Activités & Langues</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="extra-grid">
+                    <div class="extra-card glass-card">
+                        <h3><i class="fas fa-language"></i> Langues</h3>
+                        <div class="languages">
+                            <div class="lang-item">
+                                <span class="lang-name">Français</span>
+                                <div class="lang-level">
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot"></div>
+                                </div>
+                                <span class="lang-label">4/5</span>
+                            </div>
+                            <div class="lang-item">
+                                <span class="lang-name">Anglais</span>
+                                <div class="lang-level">
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot"></div>
+                                    <div class="lang-dot"></div>
+                                </div>
+                                <span class="lang-label">3/5</span>
+                            </div>
+                            <div class="lang-item">
+                                <span class="lang-name">Mooré</span>
+                                <div class="lang-level">
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot active"></div>
+                                    <div class="lang-dot"></div>
+                                    <div class="lang-dot"></div>
+                                </div>
+                                <span class="lang-label">3/5</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="extra-card glass-card">
+                        <h3><i class="fas fa-heart"></i> Activités & Bénévolat</h3>
+                        <div class="activities-list">
+                            <div class="activity-item">
+                                <div class="activity-icon"><i class="fas fa-users"></i></div>
+                                <div>
+                                    <strong>Chef d'équipe</strong>
+                                    <p>Plusieurs projets académiques de groupe</p>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 style="margin-top: 1.5rem;"><i class="fas fa-star"></i> Centres d'intérêt</h3>
+                        <div class="interests">
+                            <span class="interest-tag"><i class="fas fa-music"></i> Musique</span>
+                            <span class="interest-tag"><i class="fas fa-book-open"></i> Mangas</span>
+                            <span class="interest-tag"><i class="fas fa-gamepad"></i> Jeux vidéo</span>
+                            <span class="interest-tag"><i class="fas fa-basketball-ball"></i> Basket</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fas fa-paper-plane"></i> Contact</span>
+                    <h2 class="section-title">Me Contacter</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h4>Email</h4>
+                        <a href="mailto:ouedraogorakiswendefranckrachi@gmail.com">ouedraogorakiswendefranckrachi@gmail.com</a>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h4>Localisation</h4>
+                        <p>Ouagadougou, Burkina Faso</p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                        <h4>LinkedIn</h4>
+                        <a href="https://linkedin.com/in/rakiswende-franck-ouedraogo-27775b314" target="_blank" rel="noopener">Mon profil LinkedIn</a>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/Francky121212" target="_blank" rel="noopener">Francky121212</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="brand-bracket">&lt;</span>
+                <span class="brand-name">Franck</span>
+                <span class="brand-slash">/</span>
+                <span class="brand-bracket">&gt;</span>
+            </div>
+            <p>© 2026 Ouedraogo Franck. Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="mailto:ouedraogorakiswendefranckrachi@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://linkedin.com/in/rakiswende-franck-ouedraogo-27775b314" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Francky121212" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

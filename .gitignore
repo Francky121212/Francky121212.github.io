@@ -1,0 +1,14 @@
+node_modules/
+package.json
+package-lock.json
+extract.js
+generate_pdf.js
+cv-pdf.html
+cv-pdf-en.html
+Lettre_Motivation_ARSE_Franck_Ouedraogo.docx
+CV_Franck_Ouedraogo version finale.pdf
+HIEN Sobonw Eddie Stéphane - CV.pdf
+OUEDRAOGO Franck CV_fr.pdf
+28705-fotor-bg-remover-2026091111023 (1).png
+*.docx
+*.log
